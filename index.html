@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#08111f" />
+  <meta name="description" content="Portfólio acadêmico e profissional de Arthur Henrique de Oliveira Silva — estudante de tecnologia e desenvolvimento web." />
+  <title>Arthur Henrique | Portfólio</title>
+
+  
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+
+  
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-[#08111f] text-slate-100 antialiased selection:bg-cyan-300 selection:text-slate-950">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header sticky top-0 z-50 border-b border-white/10 bg-[#08111f]/85 backdrop-blur-xl">
+    <nav class="site-container flex h-[76px] items-center justify-between" aria-label="Navegação principal">
+      <a href="#inicio" class="brand-mark" aria-label="Arthur Henrique — página inicial">
+        <span class="brand-symbol">A<span>H</span>.</span>
+        <span class="hidden text-sm font-semibold tracking-wide text-slate-300 sm:inline">PORTFÓLIO</span>
+      </a>
+
+      <button id="menu-toggle" class="menu-toggle inline-flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 text-slate-200 md:hidden" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+
+      <div id="menu-principal" class="nav-links hidden items-center gap-8 md:flex">
+        <a href="#sobre" class="nav-link">Sobre mim</a>
+        <a href="#formacao" class="nav-link">Formação</a>
+        <a href="#projetos" class="nav-link">Projetos</a>
+        <a href="#contato" class="nav-cta">Entre em contato <i class="fa-solid fa-arrow-up-right-from-square text-xs" aria-hidden="true"></i></a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+  
+    <section id="inicio" class="hero-section relative overflow-hidden">
+      <div class="hero-grid site-container grid items-center gap-14 py-20 md:grid-cols-[1.08fr_.92fr] md:py-28">
+        <div class="relative z-10">
+          <div class="eyebrow mb-6"><span class="eyebrow-dot"></span> OLÁ, SEJA BEM-VINDO(A) AO MEU PORTFÓLIO</div>
+          <p class="mb-3 text-lg font-medium text-slate-300">Meu nome é</p>
+          <h1 class="max-w-3xl text-5xl leading-[1.06] font-black tracking-[-.045em] sm:text-6xl lg:text-7xl">
+            Arthur Henrique <span class="gradient-text">de Oliveira Silva.</span>
+          </h1>
+          <h2 class="mt-6 text-xl font-semibold text-slate-200 sm:text-2xl">Estudante de tecnologia <span class="text-cyan-300">&amp;</span> desenvolvimento web</h2>
+          <p class="mt-6 max-w-xl text-base leading-8 text-slate-400 sm:text-lg">
+            Aprendendo, criando e transformando ideias em projetos digitais. Aqui compartilho um pouco da minha trajetória, dos meus estudos e do que venho desenvolvendo na programação.
+          </p>
+          <div class="mt-9 flex flex-wrap items-center gap-4">
+            <a href="#projetos" class="button-primary">Ver meus projetos <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <a href="#sobre" class="button-ghost">Conhecer minha trajetória</a>
+          </div>
+          <div class="mt-12 flex flex-wrap gap-x-7 gap-y-3 text-sm text-slate-400">
+            <span class="inline-flex items-center gap-2"><i class="fa-solid fa-location-dot text-cyan-300" aria-hidden="true"></i> Barbacena — MG</span>
+            <span class="inline-flex items-center gap-2"><i class="fa-solid fa-graduation-cap text-cyan-300" aria-hidden="true"></i> Estudante</span>
+          </div>
+        </div>
+
+        <div class="hero-art relative mx-auto w-full max-w-[490px]" aria-label="Cartão visual com apresentação e tecnologias em estudo">
+          <div class="hero-orbit orbit-one"></div>
+          <div class="hero-orbit orbit-two"></div>
+          <div class="profile-card relative z-10">
+            <div class="flex items-center justify-between border-b border-white/10 px-5 py-4">
+              <div class="flex gap-2" aria-hidden="true"><span class="window-dot dot-pink"></span><span class="window-dot dot-yellow"></span><span class="window-dot dot-green"></span></div>
+              <span class="text-[11px] font-semibold tracking-[.18em] text-slate-500">MEU UNIVERSO DEV</span>
+              <i class="fa-solid fa-ellipsis text-slate-500" aria-hidden="true"></i>
+            </div>
+            <div class="px-6 pt-8 pb-7 sm:px-8">
+              <div class="mx-auto flex h-28 w-28 items-center justify-center rounded-[2rem] border border-cyan-200/25 bg-gradient-to-br from-cyan-300/20 via-blue-500/20 to-indigo-500/30 shadow-[0_0_65px_rgba(34,211,238,.13)]">
+                <span class="text-4xl font-black tracking-tighter text-white">AH<span class="text-cyan-300">.</span></span>
+              </div>
+              <div class="mt-6 text-center">
+                <p class="text-xl font-bold text-white">Arthur Henrique</p>
+                <p class="mt-1 text-sm text-slate-400">Construindo meu caminho na tecnologia</p>
+              </div>
+              <div class="code-window mt-8 rounded-2xl border border-white/10 bg-[#07101c] p-5 font-mono text-[12px] leading-7 sm:text-[13px]">
+                <p><span class="code-purple">const</span> <span class="code-blue">objetivo</span> = {</p>
+                <p class="pl-4"><span class="code-cyan">"aprender"</span>: <span class="code-green">true</span>,</p>
+                <p class="pl-4"><span class="code-cyan">"criar"</span>: <span class="code-green">true</span>,</p>
+                <p class="pl-4"><span class="code-cyan">"evoluir"</span>: <span class="code-green">true</span></p>
+                <p>};</p>
+                <p class="mt-2 text-slate-500"><span class="code-purple">// um passo de cada vez.</span></p>
+              </div>
+              <div class="mt-5 flex flex-wrap justify-center gap-2">
+                <span class="tech-pill">HTML5</span><span class="tech-pill">CSS3</span><span class="tech-pill">Python</span><span class="tech-pill">Tailwind</span>
+              </div>
+            </div>
+          </div>
+          <div class="floating-tag tag-top"><i class="fa-solid fa-code text-cyan-300" aria-hidden="true"></i> Criatividade + código</div>
+          <div class="floating-tag tag-bottom"><span class="status-pulse"></span> Sempre aprendendo</div>
+        </div>
+      </div>
+      <div class="hero-bottom-line" aria-hidden="true"></div>
+    </section>
+
+   
+    <section id="sobre" class="section-space site-container">
+      <div class="section-heading reveal">
+        <p class="section-kicker">01 / QUEM SOU</p>
+        <h2>Um pouco <span class="gradient-text">sobre mim.</span></h2>
+        <p>Conheça minha motivação e o que me inspira a continuar aprendendo.</p>
+      </div>
+      <div class="about-layout mt-12 grid gap-6 lg:grid-cols-[1.15fr_.85fr]">
+        <article class="glass-panel reveal p-7 sm:p-9">
+          <div class="mb-6 flex h-12 w-12 items-center justify-center rounded-2xl bg-cyan-300/10 text-xl text-cyan-300"><i class="fa-regular fa-user" aria-hidden="true"></i></div>
+          <h3 class="text-2xl font-bold text-white">Curiosidade que vira projeto.</h3>
+          <p class="mt-5 leading-8 text-slate-400">
+            Sou estudante do <strong class="font-semibold text-slate-200">IF Sudeste MG — Campus Barbacena</strong> e estou construindo minha base na área de tecnologia. Gosto de entender como as coisas funcionam, resolver problemas e colocar o conhecimento em prática.
+          </p>
+          <p class="mt-4 leading-8 text-slate-400">
+            Tenho estudado lógica de programação, Python e desenvolvimento web. Meu objetivo é continuar evoluindo, ganhar experiência por meio de projetos e criar soluções que sejam úteis para as pessoas.
+          </p>
+        </article>
+        <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-1">
+          <article class="stat-card reveal">
+            <span class="stat-icon"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i></span>
+            <div><h3>Aprendizado contínuo</h3><p>Transformar cada desafio em uma oportunidade de aprender algo novo.</p></div>
+          </article>
+          <article class="stat-card reveal">
+            <span class="stat-icon"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></span>
+            <div><h3>Aprender fazendo</h3><p>Praticar programação e desenvolver projetos para consolidar conhecimentos.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="formacao" class="section-space section-tint">
+      <div class="site-container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">02 / MINHA BASE</p>
+          <h2>Formação &amp; <span class="gradient-text">habilidades.</span></h2>
+          <p>Conhecimentos que venho desenvolvendo durante minha jornada acadêmica.</p>
+        </div>
+
+        <div class="mt-12 grid gap-8 lg:grid-cols-2">
+          <div class="reveal">
+            <h3 class="mb-6 flex items-center gap-3 text-lg font-bold text-white"><span class="heading-icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></span> Formação acadêmica</h3>
+            <article class="timeline-card">
+              <span class="timeline-dot"></span>
+              <p class="text-xs font-bold tracking-[.16em] text-cyan-300">EM ANDAMENTO</p>
+              <h4 class="mt-2 text-xl font-bold text-white">IF Sudeste MG</h4>
+              <p class="mt-1 text-sm font-medium text-slate-300">Campus Barbacena</p>
+              <p class="mt-4 leading-7 text-slate-400">Formação acadêmica em andamento, com estudos e atividades voltados à tecnologia, à programação e ao desenvolvimento de projetos.</p>
+            </article>
+            <article class="timeline-card mt-5">
+              <span class="timeline-dot timeline-dot-muted"></span>
+              <p class="text-xs font-bold tracking-[.16em] text-cyan-300">ESTUDOS COMPLEMENTARES</p>
+              <h4 class="mt-2 text-xl font-bold text-white">Prática em programação</h4>
+              <p class="mt-4 leading-7 text-slate-400">Exercícios e projetos acadêmicos para desenvolver raciocínio lógico, organização de código e resolução de problemas.</p>
+            </article>
+          </div>
+
+          <div class="reveal">
+            <h3 class="mb-6 flex items-center gap-3 text-lg font-bold text-white"><span class="heading-icon"><i class="fa-solid fa-terminal" aria-hidden="true"></i></span> Tecnologias &amp; conhecimentos</h3>
+            <div class="glass-panel h-full p-6 sm:p-8">
+              <p class="mb-6 text-sm leading-6 text-slate-400">Ferramentas e fundamentos que fazem parte dos meus estudos atuais.</p>
+              <div class="skills-grid">
+                <div class="skill-item"><span class="skill-icon html-icon"><i class="fa-brands fa-html5" aria-hidden="true"></i></span><div><strong>HTML5</strong><small>Estruturação de páginas</small></div></div>
+                <div class="skill-item"><span class="skill-icon css-icon"><i class="fa-brands fa-css3-alt" aria-hidden="true"></i></span><div><strong>CSS3</strong><small>Estilização e layouts</small></div></div>
+                <div class="skill-item"><span class="skill-icon py-icon"><i class="fa-brands fa-python" aria-hidden="true"></i></span><div><strong>Python</strong><small>Lógica e fundamentos</small></div></div>
+                <div class="skill-item"><span class="skill-icon js-icon"><i class="fa-brands fa-js" aria-hidden="true"></i></span><div><strong>JavaScript</strong><small>Em aprendizado</small></div></div>
+                <div class="skill-item"><span class="skill-icon tw-icon"><i class="fa-solid fa-wind" aria-hidden="true"></i></span><div><strong>Tailwind CSS</strong><small>Estilização responsiva</small></div></div>
+                <div class="skill-item"><span class="skill-icon logic-icon"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i></span><div><strong>Lógica</strong><small>Algoritmos e resolução</small></div></div>
+              </div>
+              <div class="mt-8 rounded-xl border border-cyan-300/15 bg-cyan-300/[.06] p-4 text-sm leading-6 text-slate-300">
+                <i class="fa-solid fa-circle-info mr-2 text-cyan-300" aria-hidden="true"></i>
+                Esta lista representa conhecimentos em estudo e prática, não níveis profissionais de domínio.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   
+    <section id="projetos" class="section-space site-container">
+      <div class="section-heading reveal">
+        <p class="section-kicker">03 / MÃO NA MASSA</p>
+        <h2>Projetos em <span class="gradient-text">destaque.</span></h2>
+        <p>Ideias e atividades que representam meu processo de aprendizado.</p>
+      </div>
+
+      <div class="mt-12 grid gap-6 lg:grid-cols-2">
+        <article class="project-card reveal">
+          <div class="project-visual library-visual">
+            <div class="visual-topline"><span>PROJETO PESSOAL</span><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></div>
+            <div class="library-window">
+              <div class="library-sidebar"><span></span><span></span><span></span><span></span></div>
+              <div class="library-content">
+                <div class="library-search"></div>
+                <div class="library-cards"><span><i class="fa-solid fa-book-open" aria-hidden="true"></i></span><span><i class="fa-solid fa-film" aria-hidden="true"></i></span><span><i class="fa-solid fa-tv" aria-hidden="true"></i></span></div>
+                <div class="library-lines"><i></i><i></i><i></i></div>
+              </div>
+            </div>
+            <span class="visual-glow"></span>
+          </div>
+          <div class="p-7 sm:p-8">
+            <div class="mb-4 flex flex-wrap items-center justify-between gap-3"><span class="project-type">DESENVOLVIMENTO WEB</span><span class="project-status"><span></span> Em desenvolvimento</span></div>
+            <h3 class="text-2xl font-bold text-white">Minha Livroteca</h3>
+            <p class="mt-4 leading-7 text-slate-400">Um projeto pessoal para organizar livros, filmes, séries e animes em um só lugar, registrando informações e acompanhando minha própria coleção.</p>
+            <div class="mt-6 flex flex-wrap gap-2"><span class="project-tag">HTML</span><span class="project-tag">CSS</span><span class="project-tag">JavaScript</span></div>
+            <div class="mt-7 border-t border-white/10 pt-5 text-sm text-slate-300"><i class="fa-solid fa-wand-magic-sparkles mr-2 text-cyan-300" aria-hidden="true"></i> Busca, filtros, avaliações, favoritos e organização por categorias.</div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-visual python-visual">
+            <div class="visual-topline"><span>ATIVIDADE ACADÊMICA</span><i class="fa-solid fa-code" aria-hidden="true"></i></div>
+            <div class="python-editor">
+              <div class="editor-gutter">01<br>02<br>03<br>04<br>05<br>06<br>07</div>
+              <div class="editor-code"><span class="code-purple">from</span> dataclasses <span class="code-purple">import</span> dataclass<br><br><span class="code-purple">@dataclass</span><br><span class="code-blue">class</span> <span class="code-yellow">Projeto</span>:<br>&nbsp;&nbsp;nome: <span class="code-green">str</span><br>&nbsp;&nbsp;em_andamento: <span class="code-green">bool</span><br><br><span class="code-comment"># praticar, testar, evoluir!</span></div>
+            </div>
+            <span class="visual-glow python-glow"></span>
+          </div>
+          <div class="p-7 sm:p-8">
+            <div class="mb-4 flex flex-wrap items-center justify-between gap-3"><span class="project-type">LÓGICA DE PROGRAMAÇÃO</span><span class="project-status"><span></span> Em prática</span></div>
+            <h3 class="text-2xl font-bold text-white">Estudos com Python</h3>
+            <p class="mt-4 leading-7 text-slate-400">Exercícios acadêmicos para desenvolver raciocínio lógico e aprender a organizar dados, trabalhar com estruturas e construir programas.</p>
+            <div class="mt-6 flex flex-wrap gap-2"><span class="project-tag">Python</span><span class="project-tag">Matrizes</span><span class="project-tag">Arquivos</span><span class="project-tag">Dataclasses</span></div>
+            <div class="mt-7 border-t border-white/10 pt-5 text-sm text-slate-300"><i class="fa-solid fa-puzzle-piece mr-2 text-cyan-300" aria-hidden="true"></i> Prática com listas, matrizes, cadastro, pesquisa e manipulação de informações.</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="section-space section-contact">
+      <div class="site-container">
+        <div class="contact-panel reveal">
+          <div class="contact-decoration decoration-a" aria-hidden="true"></div>
+          <div class="contact-decoration decoration-b" aria-hidden="true"></div>
+          <div class="relative z-10 mx-auto max-w-3xl text-center">
+            <p class="section-kicker justify-center">04 / VAMOS CONVERSAR?</p>
+            <h2 class="mt-4 text-4xl leading-tight font-black tracking-tight text-white sm:text-5xl">Toda boa ideia começa com uma <span class="gradient-text">conversa.</span></h2>
+            <p class="mx-auto mt-6 max-w-xl text-base leading-8 text-slate-300">Estou sempre aberto a aprender, trocar conhecimentos e conhecer novas oportunidades. Entre em contato!</p>
+            <a class="button-primary mt-8" href="mailto:7arthurh@gmail.com"> <i class="fa-regular fa-envelope" aria-hidden="true"></i> Enviar um e-mail</a>
+            <div class="mt-9 flex flex-wrap justify-center gap-3">
+              <!-- IMPORTANTE: substitua os endereços de exemplo pelos seus perfis reais antes de publicar. -->
+              <a class="social-link" href="https://github.com/Arthwebb" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i><span>GitHub</span></a>
+              <a class="social-link" href="mailto:SEU_EMAIL_AQUI" aria-label="E-mail"><i class="fa-regular fa-envelope" aria-hidden="true"></i><span>E-mail</span></a>
+            </div>
+            <p class="mt-6 text-xs leading-5 text-slate-500">Antes de publicar, personalize os links de contato no arquivo <code>index.html</code>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-white/10 py-7">
+    <div class="site-container flex flex-col items-center justify-between gap-3 text-center sm:flex-row sm:text-left">
+      <a href="#inicio" class="brand-mark"><span class="brand-symbol text-2xl">AH<span>.</span></span></a>
+      <p class="text-sm text-slate-500">© <span id="current-year">2026</span> Arthur Henrique de Oliveira Silva. Feito com dedicação e curiosidade.</p>
+      <a href="#inicio" class="back-top text-sm text-slate-400 transition hover:text-cyan-300">Voltar ao topo <i class="fa-solid fa-arrow-up ml-1" aria-hidden="true"></i></a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
